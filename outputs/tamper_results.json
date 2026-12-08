@@ -1,0 +1,360 @@
+{
+  "part_a": [
+    {
+      "mode": "gcm",
+      "region": "ct",
+      "what": "байт 2325 (шифртекст) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "ct-first",
+      "what": "біт 0 байта 235 (перший байт шифртексту)",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "tag",
+      "what": "байт 4431 (тег) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "iv",
+      "what": "IV/nonce: інвертовано 1 біт",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "header",
+      "what": "orig_size 4181 -> 4182",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "mode",
+      "what": "mode gcm -> gcm-siv",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "trunc",
+      "what": "видалено 5 останніх байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "append",
+      "what": "дописано 16 випадкових байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "swap",
+      "what": "переставлено блоки 0 і 1",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm",
+      "region": "splice",
+      "what": "тіло і тег з іншого файлу того ж ключа",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "ct",
+      "what": "байт 2346 (шифртекст) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "ct-first",
+      "what": "біт 0 байта 250 (перший байт шифртексту)",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "tag",
+      "what": "байт 4473 (тег) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "iv",
+      "what": "IV/nonce: інвертовано 1 біт",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "header",
+      "what": "orig_size 4181 -> 4182",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "mode",
+      "what": "mode cbc -> ctr",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "trunc",
+      "what": "видалено 5 останніх байтів",
+      "detected": true,
+      "error": "FormatError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "append",
+      "what": "дописано 16 випадкових байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "swap",
+      "what": "переставлено блоки 0 і 1",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "cbc",
+      "region": "splice",
+      "what": "тіло і тег з іншого файлу того ж ключа",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "ct",
+      "what": "байт 2337 (шифртекст) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "ct-first",
+      "what": "біт 0 байта 247 (перший байт шифртексту)",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "tag",
+      "what": "байт 4459 (тег) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "iv",
+      "what": "IV/nonce: інвертовано 1 біт",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "header",
+      "what": "orig_size 4181 -> 4182",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "mode",
+      "what": "mode ctr -> cbc",
+      "detected": true,
+      "error": "FormatError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "trunc",
+      "what": "видалено 5 останніх байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "append",
+      "what": "дописано 16 випадкових байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "swap",
+      "what": "переставлено блоки 0 і 1",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "ctr",
+      "region": "splice",
+      "what": "тіло і тег з іншого файлу того ж ключа",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "ct",
+      "what": "байт 2329 (шифртекст) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "ct-first",
+      "what": "біт 0 байта 239 (перший байт шифртексту)",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "tag",
+      "what": "байт 4435 (тег) ^ 0xFF",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "iv",
+      "what": "IV/nonce: інвертовано 1 біт",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "header",
+      "what": "orig_size 4181 -> 4182",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "mode",
+      "what": "mode gcm-siv -> gcm",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "trunc",
+      "what": "видалено 5 останніх байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "append",
+      "what": "дописано 16 випадкових байтів",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "swap",
+      "what": "переставлено блоки 0 і 1",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    },
+    {
+      "mode": "gcm-siv",
+      "region": "splice",
+      "what": "тіло і тег з іншого файлу того ж ключа",
+      "detected": true,
+      "error": "IntegrityError",
+      "output_created": false
+    }
+  ],
+  "part_b": [
+    {
+      "id": "B1",
+      "attack": "bit-flipping CBC (IV)",
+      "raw": "PAY:9100UAH;TO:Ivanenko;ID:4471",
+      "ours": "IntegrityError (HMAC)"
+    },
+    {
+      "id": "B2",
+      "attack": "malleability CTR",
+      "raw": "PAY:9100UAH;TO:Ivanenko;ID:4471",
+      "ours": "IntegrityError (HMAC)"
+    },
+    {
+      "id": "B3",
+      "attack": "padding oracle (витік)",
+      "raw": "1/256 різних відповідей",
+      "ours": "HMAC до зняття паддингу, одна помилка IntegrityError"
+    },
+    {
+      "id": "B4",
+      "attack": "повтор nonce GCM",
+      "raw": "Salary: Kovalenko 9000 UAH",
+      "ours": "унікальний ключ файлу (HKDF+file_salt), відбитки повторів"
+    },
+    {
+      "id": "B5",
+      "attack": "повтор nonce GCM-SIV",
+      "raw": "лише рівність повідомлень",
+      "ours": "—"
+    }
+  ],
+  "part_c": {
+    "attack": "rollback",
+    "result": "limit=1000"
+  }
+}
